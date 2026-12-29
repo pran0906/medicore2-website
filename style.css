@@ -1,0 +1,70 @@
+/* MediCore beginner-level CSS */
+body { font-family: Arial, sans-serif; margin: 0; background: #f4f8fb; color: #1e2f3d; font-size: 17px; line-height: 1.6; }
+.topbar { background: #123b5a; color: white; padding: 8px 5%; font-size: 13px; display: flex; justify-content: space-between; }
+header { background: white; border-bottom: 1px solid #d5e1e9; }
+.navwrap { max-width: 1100px; margin: auto; padding: 15px 20px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; }
+.brand { color: #123b5a; font-size: 23px; font-weight: bold; text-decoration: none; }
+.brandmark { color: #078b91; margin-right: 8px; }
+nav a { color: #1d3c53; text-decoration: none; padding: 9px 12px; display: inline-block; }
+nav a:hover, nav a.active { color: #087f89; background: #e9f6f6; border-radius: 5px; }
+.container { max-width: 1100px; margin: 25px auto; padding: 0 20px; }
+h1, h2, h3, h4 { color: #123b5a; line-height: 1.25; }
+h1 { font-size: 38px; } h2 { font-size: 27px; margin-top: 30px; } h3 { font-size: 21px; }
+p { margin: 10px 0 15px; } a { color: #066b7b; }
+.hero, .pagehero { background: #e3f1f8; padding: 30px; border-radius: 12px; margin: 20px 0 30px; }
+.hero { display: flex; justify-content: space-between; align-items: center; gap: 25px; }
+.hero-art { font-size: 110px; color: #087f89; padding: 15px; }
+.eyebrow, .tag { color: #087f89; font-size: 13px; font-weight: bold; letter-spacing: 1px; }
+.btn, button { display: inline-block; background: #087f89; color: white; padding: 10px 17px; border: 0; border-radius: 5px; text-decoration: none; cursor: pointer; margin: 5px 5px 5px 0; font-size: 16px; }
+.btn:hover, button:hover { background: #075c68; }.btn.secondary { background: #315b78; }
+.grid { display: flex; flex-wrap: wrap; gap: 16px; margin: 20px 0; }
+.card { background: white; border: 1px solid #d7e2e9; border-radius: 9px; padding: 20px; flex: 1 1 250px; }
+.card:hover { border-color: #71b8c0; }.icon { font-size: 30px; margin-bottom: 8px; }
+.sectionhead { margin: 28px 0 12px; }.sectionhead p, .small { color: #405363; font-size: 15px; }
+.resource-list a { display: block; background: white; border: 1px solid #d7e2e9; padding: 12px; margin: 8px 0; border-radius: 5px; text-decoration: none; }
+.resource-list a:hover { background: #edf7fa; }.callout { background: #fff7e9; border-left: 5px solid #e2a34b; padding: 15px; margin: 20px 0; }
+.info-table { width: 100%; border-collapse: collapse; background: white; margin: 18px 0; }
+.info-table th, .info-table td { border: 1px solid #cbd9e2; padding: 10px; text-align: left; }
+.info-table th { background: #dcecf4; color: #123b5a; }
+.list { padding-left: 25px; }.list li { margin: 8px 0; }
+.two-col { display: flex; gap: 16px; }.two-col > * { flex: 1; }
+.quiz-question, fieldset { background: white; border: 1px solid #d7e2e9; padding: 15px; margin: 12px 0; border-radius: 7px; }
+fieldset label { display: block; margin: 7px 0; } legend { font-weight: bold; color: #123b5a; padding: 0 5px; }
+.answer-key, details { background: white; border: 1px solid #d7e2e9; border-radius: 7px; padding: 15px; margin: 12px 0; }
+summary { color: #066b7b; font-weight: bold; cursor: pointer; }
+footer { background: #123b5a; color: white; padding: 25px 5%; margin-top: 40px; }
+.footerinner { max-width: 1100px; margin: auto; display: flex; justify-content: space-between; gap: 25px; flex-wrap: wrap; }.footerinner p { margin: 5px 0; }.footerinner a { color: #d5f2f2; }
+hr { border: 0; border-top: 1px solid #d2e0e7; margin: 35px 0; }
+/* Anatomy viewer layout */
+.anatomy-lab-grid { display: flex; gap: 20px; align-items: flex-start; }.model-panel { flex: 2; min-width: 0; }.system-panel { flex: 1; background: white; border: 1px solid #d7e2e9; padding: 16px; border-radius: 8px; }
+.model-toolbar { display: flex; justify-content: space-between; flex-wrap: wrap; padding: 10px; }.model-frame { width: 100%; height: 430px; }.model-frame iframe { width: 100%; height: 100%; border: 0; }.model-hint { font-size: 14px; color: #405363; }.system-buttons { display: flex; flex-wrap: wrap; gap: 5px; }.system-button { font-size: 14px; padding: 7px 10px; }.system-button.active { background: #123b5a; }.system-info { background: #edf6f8; padding: 12px; margin-top: 12px; border-radius: 6px; }
+@media (max-width: 700px) { .topbar { display: block; } .hero, .two-col, .anatomy-lab-grid { display: block; } h1 { font-size: 30px; } .hero-art { font-size: 65px; } .model-frame { height: 300px; } nav a { padding: 7px; } }
+
+/* Feedback form - beginner-level CSS */
+.feedback-card { max-width: 780px; }
+.feedback-card label { display: block; margin: 8px 0; }
+.feedback-card input[type="text"], .feedback-card input[type="email"], .feedback-card select, .feedback-card textarea { width: 100%; box-sizing: border-box; padding: 10px; margin: 5px 0 12px; border: 1px solid #b9cbd6; border-radius: 5px; font: inherit; background: white; color: #1e2f3d; }
+.feedback-card input[type="radio"], .feedback-card input[type="checkbox"] { accent-color: #087f89; margin-right: 7px; }
+.feedback-card fieldset { margin: 15px 0; }
+.feedback-card textarea { resize: vertical; }
+.feedback-card .reset-button { background: #405363; }
+.form-note { background: #edf6f8; border-left: 4px solid #087f89; padding: 12px; font-size: 14px; }
+
+
+/* Images and videos - simple beginner-level CSS */
+.photo-gallery { display: flex; gap: 18px; flex-wrap: wrap; margin: 18px 0 30px; }
+.photo-gallery figure { background: white; border: 1px solid #d7e2e9; border-radius: 8px; padding: 10px; margin: 0; flex: 1 1 250px; }
+.photo-gallery img { width: 100%; height: 190px; object-fit: cover; border-radius: 6px; }
+.photo-gallery figcaption, .learning-photo figcaption { color: #405363; font-size: 14px; padding: 7px 2px 2px; }
+.video-grid { display: flex; gap: 20px; flex-wrap: wrap; }
+.video-card { background: white; border: 1px solid #d7e2e9; border-radius: 8px; padding: 12px; flex: 1 1 400px; }
+.video-thumbnail { display: block; position: relative; width: 100%; aspect-ratio: 16 / 9; overflow: hidden; border-radius: 6px; background: #123b5a; }
+.video-thumbnail img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.video-thumbnail:hover img { opacity: 0.82; }
+.play-button { position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); background: #e62117; color: white; font-size: 25px; line-height: 1; padding: 13px 19px; border-radius: 12px; }
+.video-watch { margin-top: 3px; }
+.video-card h3 { margin-bottom: 5px; }
+.video-card p { margin-top: 5px; }
+.learning-photo { background: white; border: 1px solid #d7e2e9; border-radius: 8px; padding: 10px; margin: 18px 0; }
+.learning-photo img { display: block; width: 100%; max-height: 300px; object-fit: cover; border-radius: 6px; }
+@media (max-width: 700px) { .photo-gallery, .video-grid { display: block; } .photo-gallery figure, .video-card { margin-bottom: 15px; } }

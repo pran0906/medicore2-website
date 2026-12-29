@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="MediCore medical learning and healthcare education resource.">
+  <title>Human Anatomy Explorer | MediCore</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="topbar"><span>MEDICAL EDUCATION • KNOWLEDGE • PROFESSIONAL DEVELOPMENT</span><span>Educational reference platform</span></div>
+  <header><div class="navwrap">
+    <a class="brand" href="index.html"><span class="brandmark">✚</span><span>MEDICORE</span></a>
+    <nav aria-label="Main navigation"><a href="index.html">Home</a>
+<a class="active" href="anatomy.html">Anatomy</a>
+<a href="learning.html">Learning Centre</a></nav>
+  </div></header>
+  <main class="container">
+<section class="pagehero"><div class="eyebrow">FOUNDATIONAL SCIENCES</div><h1>Human Anatomy Explorer</h1><p>An organised introduction to the structures of the human body, their locations and their major functions. Use this page as a learning overview, then consult a current anatomy text or atlas for detailed study.</p></section>
+<div class="sectionhead"><h2>Major body systems</h2><p>Structure and function at a glance</p></div>
+<table class="info-table"><thead><tr><th>System</th><th>Main components</th><th>Core function</th></tr></thead><tbody>
+<tr><td>Cardiovascular</td><td>Heart, blood and blood vessels</td><td>Transports oxygen, nutrients, hormones and waste products.</td></tr>
+<tr><td>Respiratory</td><td>Airways, lungs and respiratory muscles</td><td>Enables gas exchange: oxygen uptake and carbon dioxide removal.</td></tr>
+<tr><td>Nervous</td><td>Brain, spinal cord and peripheral nerves</td><td>Receives information and coordinates body responses.</td></tr>
+<tr><td>Musculoskeletal</td><td>Bones, joints, skeletal muscles and connective tissues</td><td>Supports the body, protects organs and enables movement.</td></tr>
+<tr><td>Digestive</td><td>Gastrointestinal tract, liver, pancreas and gallbladder</td><td>Processes food, absorbs nutrients and eliminates solid waste.</td></tr>
+<tr><td>Urinary</td><td>Kidneys, ureters, bladder and urethra</td><td>Filters blood, regulates fluid balance and produces urine.</td></tr>
+<tr><td>Endocrine</td><td>Hormone-producing glands and tissues</td><td>Regulates growth, metabolism, reproduction and other functions.</td></tr>
+<tr><td>Immune/lymphatic</td><td>Lymph nodes, lymphatic vessels, spleen and immune cells</td><td>Supports fluid balance and defence against infection.</td></tr>
+</tbody></table>
+
+<section class="anatomy-lab" id="interactive-anatomy">
+  <div class="sectionhead">
+    <h2>Interactive 3D Anatomy Lab</h2>
+    <p>Rotate, zoom and explore a full-body anatomical model</p>
+  </div>
+  <div class="anatomy-lab-grid">
+    <div class="model-panel">
+      <div class="model-toolbar">
+        <span class="model-live"><span></span> 3D MODEL VIEWER</span>
+        <a href="https://sketchfab.com/3d-models/animated-full-human-body-anatomy-9b0b079953b840bc9a13f524b60041e4"
+           target="_blank" rel="noopener">Open model source ↗</a>
+      </div>
+      <div class="model-frame">
+        <iframe
+          title="Interactive full human body anatomy 3D model"
+          src="https://sketchfab.com/models/9b0b079953b840bc9a13f524b60041e4/embed?autostart=0&ui_theme=dark"
+          allow="autoplay; fullscreen; xr-spatial-tracking"
+          allowfullscreen
+          loading="lazy">
+        </iframe>
+      </div>
+      <p class="model-hint">Tip: drag to rotate • scroll or pinch to zoom • use the viewer controls for more options.</p>
+    </div>
+    <aside class="system-panel">
+      <div class="eyebrow">LEARNING GUIDE</div>
+      <h3>Explore body systems</h3>
+      <p class="system-intro">Choose a system to read a short learning note while exploring the 3D model.</p>
+      <div class="system-buttons" role="group" aria-label="Choose an anatomical system">
+        <button class="system-button active" type="button" data-system="skeletal">Skeletal system</button>
+        <button class="system-button" type="button" data-system="muscular">Muscular system</button>
+        <button class="system-button" type="button" data-system="nervous">Nervous system</button>
+        <button class="system-button" type="button" data-system="cardiovascular">Cardiovascular</button>
+        <button class="system-button" type="button" data-system="respiratory">Respiratory system</button>
+        <button class="system-button" type="button" data-system="digestive">Digestive system</button>
+        <button class="system-button" type="button" data-system="urinary">Urinary system</button>
+      </div>
+      <div class="system-info" aria-live="polite">
+        <span class="info-label">SELECTED SYSTEM</span>
+        <h4 id="system-title">Skeletal system</h4>
+        <p id="system-description">The skeleton provides support, protects many internal organs and works with muscles to produce movement. It also stores minerals and contains bone marrow.</p>
+        <p class="info-note" id="system-components"><strong>Main structures:</strong> bones, joints, cartilage and ligaments.</p>
+      </div>
+    </aside>
+  </div>
+  <div class="callout anatomy-disclaimer"><strong>Educational note:</strong> This embedded model is an external learning resource. Availability and viewer controls depend on the hosting service. Use a recognised anatomy textbook or institutional resource to verify details; this viewer is not a clinical reference.</div>
+</section>
+<script>
+  const anatomyNotes = {
+    skeletal: {
+      title: "Skeletal system",
+      description: "The skeleton provides support, protects many internal organs and works with muscles to produce movement. It also stores minerals and contains bone marrow.",
+      components: "Main structures: bones, joints, cartilage and ligaments."
+    },
+    muscular: {
+      title: "Muscular system",
+      description: "Skeletal muscles contract to move the body and help maintain posture. Smooth and cardiac muscle perform important involuntary functions.",
+      components: "Main structures: skeletal muscles, tendons, smooth muscle and cardiac muscle."
+    },
+    nervous: {
+      title: "Nervous system",
+      description: "The nervous system receives sensory information, processes it and coordinates responses throughout the body.",
+      components: "Main structures: brain, spinal cord, peripheral nerves and sensory receptors."
+    },
+    cardiovascular: {
+      title: "Cardiovascular system",
+      description: "The cardiovascular system circulates blood to deliver oxygen and nutrients and transport carbon dioxide and other waste products.",
+      components: "Main structures: heart, blood, arteries, veins and capillaries."
+    },
+    respiratory: {
+      title: "Respiratory system",
+      description: "The respiratory system moves air into and out of the lungs and enables gas exchange between the air and the blood.",
+      components: "Main structures: nose, pharynx, larynx, trachea, bronchi and lungs."
+    },
+    digestive: {
+      title: "Digestive system",
+      description: "The digestive system breaks food into smaller substances, absorbs nutrients and water, and moves undigested material out of the body.",
+      components: "Main structures: mouth, oesophagus, stomach, intestines, liver, pancreas and gallbladder."
+    },
+    urinary: {
+      title: "Urinary system",
+      description: "The urinary system filters blood, helps regulate fluid and electrolyte balance, and removes waste products in urine.",
+      components: "Main structures: kidneys, ureters, urinary bladder and urethra."
+    }
+  };
+
+  document.querySelectorAll(".system-button").forEach((button) => {
+    button.addEventListener("click", () => {
+      const note = anatomyNotes[button.dataset.system];
+      if (!note) return;
+      document.querySelectorAll(".system-button").forEach((item) => {
+        item.classList.toggle("active", item === button);
+      });
+      document.getElementById("system-title").textContent = note.title;
+      document.getElementById("system-description").textContent = note.description;
+      document.getElementById("system-components").innerHTML = "<strong>" + note.components.split(":")[0] + ":</strong>" + note.components.split(":").slice(1).join(":");
+    });
+  });
+</script>
+
+<div class="sectionhead"><h2>How to study an anatomical structure</h2></div>
+<div class="grid">
+ <article class="card"><div class="icon">📍</div><h3>Location</h3><p>Identify the region, anatomical position and relationships with nearby structures.</p></article>
+ <article class="card"><div class="icon">🧩</div><h3>Structure</h3><p>Learn its parts, tissue organisation, blood supply and nerve supply where relevant.</p></article>
+ <article class="card"><div class="icon">⚙️</div><h3>Function</h3><p>Connect the structure to its normal physiological role and clinical significance.</p></article>
+</div>
+<div class="callout"><strong>Study note:</strong> Anatomy describes structure; physiology explains function. Learning them together helps build a stronger foundation for clinical subjects.</div>
+<h2>Useful anatomy resources</h2><div class="resource-list">
+<a href="https://www.ncbi.nlm.nih.gov/books/" target="_blank" rel="noopener">NCBI Bookshelf — anatomy and physiology references ↗</a>
+<a href="https://medlineplus.gov/anatomy.html" target="_blank" rel="noopener">MedlinePlus — anatomy information ↗</a>
+</div>
+</main>
+  <footer><div class="footerinner">
+    <div><strong>MEDICORE</strong><p>Learn • Explore • Understand • Practice</p><p>Medical Learning Hub</p></div>
+    <div><strong>Important notice</strong><p>For education only. Not a substitute for clinical judgement,</p><p>local protocols or advice from a qualified healthcare professional.</p></div>
+    <div><strong>Explore</strong><p><a href="index.html">Home</a> · <a href="learning.html">Learning Centre</a></p></div>
+  </div></footer>
+</body></html>
